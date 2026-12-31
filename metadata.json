@@ -1,0 +1,6 @@
+{
+  "name": "TexRefine",
+  "description": "Precision academic writing refinement workspace for LaTeX research papers with LaTeX token protection, protected technical terms, sentence-role diagnosis, and inline diff review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
